@@ -1,0 +1,39 @@
+schema: spec-driven
+skillsScope: project
+
+context: |
+  Project: GoldenOwl AI Intern Assignment - Resume Intelligence System (v1.0).
+  Source spec: assignments/01-resume-intelligence/README.md (keep assignments/ unmodified).
+  Deadline: 2027-01-01 11:00 AM (+07:00). Prioritize working, reproducible end-to-end delivery over extra features.
+  Scope decisions:
+  - English-only resumes to keep scope focused.
+  - 100% local tech stack by default (no paid APIs required); configure LLM/model settings via .env (.env.example).
+  - Section-based chunking is used starting in Task 1 baseline (with resume_id, page, section metadata and raw text preserved for citation verification).
+  Mandatory CLI interface (exact flags required):
+  - python run.py extract --input <dir> --output <dir>
+  - python run.py index --input <dir>
+  - python run.py ask --questions <file.jsonl> --output <answers.jsonl>
+  - python run.py eval --labels labels/ --output metrics.json
+  Mandatory output contracts:
+  - Extracted resume JSON must validate against resume.schema.json and include top-level keys:
+    name, email, phone, education, experience, skills, projects, certifications (last five are lists; missing -> null or []).
+  - Each ask output line (JSONL): {"id", "answer", "citations": [{"resume_id", "page", "quote"}], "answerable": true|false}.
+  - All reported metrics in REPORT.md must be strictly reproducible via python run.py eval. Never fabricate metrics.
+  - Keep Dockerfile or one-command setup updated when dependencies change.
+
+rules:
+  proposal:
+    - Explicitly state what is in scope and out of scope.
+    - Keep proposals concise and mapped to the assignment requirements.
+  tasks:
+    - Include concrete verification commands for every phase.
+    - Verify CLI compatibility against the mandatory interface contract.
+
+operations:
+  apply:
+    guidance:
+      - Run targeted verification commands after implementing changes.
+      - Never modify files under assignments/ unless explicitly requested.
+  archive:
+    guidance:
+      - Summarize what was verified and any deferred items before finishing.
