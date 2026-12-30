@@ -85,6 +85,7 @@
   - Record before/after table including **metrics, latency, and cost**.
   - Collect **≥ 5 concrete failure examples** for error analysis.
   - **Key experiment planned (from Task 1 observation):** Keep **Tesseract OCR** as the honest Task 1 baseline (measurable errors on `pdf_scanned/` & `img/`, e.g., misread phone/email/years like `2016 → 2076`), record those numbers in Sprint 4, then switch to a **local Vision LLM (e.g. `qwen2.5vl`)** in Task 2 to produce a strong Before/After table for `REPORT.md`.
+  - **Optional HR UX / Query Router enhancement (deferred from Sprint 3):** Add explicit `/slash` command intent overrides (e.g., `/single-candidate`, `/comparison`, `/multi-candidate`, `/jd-fit`) on top of the automatic natural-language query router so trained HR users can deterministically lock query intent when desired (while keeping natural-language auto-routing as default for automated JSONL evaluation).
 - **Done criteria:** Reproducible experiment scripts/flags and a clean before/after comparison table explaining why each change helped or did not.
 
 ---

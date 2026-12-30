@@ -23,7 +23,7 @@ from src.ie.validator import (
 )
 from src.parser.id_utils import discover_resumes
 from src.parser.ocr import OCREngine
-from src.parser.reader import combine_pages_text, parse_resume_pages
+from src.parser.reader import combine_pages_text, compute_file_sha256, parse_resume_pages
 
 logger = logging.getLogger(__name__)
 
@@ -129,6 +129,47 @@ def extract_from_text(
     return empty_resume()
 
 
+def save_extracted_cache(
+    cache_dir: Path,
+    resume_id: str,
+    source_sha256: str,
+    record: dict[str, Any],
+) -> Path:
+    """Persist an extracted IE JSON record keyed by source file SHA-256."""
+    cache_dir.mkdir(parents=True, exist_ok=True)
+    cache_file = cache_dir / f"{resume_id}.json"
+    payload = {
+        "resume_id": resume_id,
+        "source_sha256": source_sha256,
+        "record": record,
+    }
+    cache_file.write_text(json.dumps(payload, indent=2, ensure_ascii=False), encoding="utf-8")
+    return cache_file
+
+
+def load_extracted_cache(
+    cache_dir: Path,
+    resume_id: str,
+    expected_sha256: str,
+) -> dict[str, Any] | None:
+    """Load cached IE JSON record only when its source_sha256 matches expected_sha256."""
+    cache_file = cache_dir / f"{resume_id}.json"
+    if not cache_file.exists():
+        return None
+    try:
+        payload = json.loads(cache_file.read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError):
+        return None
+    if not isinstance(payload, dict):
+        return None
+    if payload.get("source_sha256") != expected_sha256:
+        return None
+    record = payload.get("record")
+    if not isinstance(record, dict):
+        return None
+    return record
+
+
 def extract_directory(
     input_dir: Path,
     output_dir: Path,
@@ -189,6 +230,8 @@ def extract_directory(
 
         out_path = output_dir / f"{resume_id}.json"
         out_path.write_text(json.dumps(record, indent=2, ensure_ascii=False), encoding="utf-8")
+        source_sha256 = compute_file_sha256(file_path)
+        save_extracted_cache(settings.extracted_cache_dir, resume_id, source_sha256, record)
         written.append(out_path)
 
     return written

@@ -20,6 +20,11 @@ class Settings:
     ocr_min_chars_per_page: int = 40
     ocr_dpi: int = 400
     page_cache_dir: Path = Path("data/cache/pages")
+    extracted_cache_dir: Path = Path("data/cache/extracted")
+    index_dir: Path = Path("data/index")
+    embedding_model: str = "BAAI/bge-small-en-v1.5"
+    job_description_path: Path = Path("data/job_description.md")
+    rag_top_k: int = 5
     max_extract_retries: int = 1
 
 
@@ -42,6 +47,10 @@ def load_settings(env_path: Path | None = None) -> Settings:
 
     tesseract_raw = (os.getenv("TESSERACT_CMD") or "").strip()
     cache_raw = (os.getenv("PAGE_CACHE_DIR") or "").strip() or "data/cache/pages"
+    extracted_cache_raw = (os.getenv("EXTRACTED_CACHE_DIR") or "").strip() or "data/cache/extracted"
+    index_raw = (os.getenv("INDEX_DIR") or "").strip() or "data/index"
+    embedding_model = (os.getenv("EMBEDDING_MODEL") or "").strip() or "BAAI/bge-small-en-v1.5"
+    jd_raw = (os.getenv("JOB_DESCRIPTION_PATH") or "").strip() or "data/job_description.md"
     base_url = (os.getenv("OLLAMA_BASE_URL") or "").strip().rstrip("/") or "http://localhost:11434"
     model = (os.getenv("OLLAMA_MODEL") or "").strip() or "qwen2.5:3b"
 
@@ -53,5 +62,10 @@ def load_settings(env_path: Path | None = None) -> Settings:
         ocr_min_chars_per_page=_get_int("OCR_MIN_CHARS_PER_PAGE", 40),
         ocr_dpi=_get_int("OCR_DPI", 400),
         page_cache_dir=Path(cache_raw),
+        extracted_cache_dir=Path(extracted_cache_raw),
+        index_dir=Path(index_raw),
+        embedding_model=embedding_model,
+        job_description_path=Path(jd_raw),
+        rag_top_k=max(1, _get_int("RAG_TOP_K", 5)),
         max_extract_retries=max(0, _get_int("MAX_EXTRACT_RETRIES", 1)),
     )

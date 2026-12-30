@@ -17,6 +17,8 @@ from pathlib import Path
 
 from src.config import load_settings
 from src.ie.extractor import extract_directory
+from src.rag.indexer import index_directory
+from src.rag.pipeline import answer_questions_file
 
 
 def _cmd_extract(args: argparse.Namespace) -> int:
@@ -32,6 +34,37 @@ def _cmd_extract(args: argparse.Namespace) -> int:
         return 1
 
     print(f"Done: extracted {len(written)} resume(s) to {args.output}")
+    return 0
+
+
+def _cmd_index(args: argparse.Namespace) -> int:
+    settings = load_settings()
+    try:
+        index_dir = index_directory(
+            input_dir=Path(args.input),
+            settings=settings,
+        )
+    except Exception as exc:
+        print(f"ERROR: {exc}", file=sys.stderr)
+        return 1
+
+    print(f"Done: indexed documents from {args.input} into {index_dir}")
+    return 0
+
+
+def _cmd_ask(args: argparse.Namespace) -> int:
+    settings = load_settings()
+    try:
+        answers = answer_questions_file(
+            questions_path=Path(args.questions),
+            output_path=Path(args.output),
+            settings=settings,
+        )
+    except Exception as exc:
+        print(f"ERROR: {exc}", file=sys.stderr)
+        return 1
+
+    print(f"Done: answered {len(answers)} question(s) -> {args.output}")
     return 0
 
 
@@ -59,18 +92,18 @@ def build_parser() -> argparse.ArgumentParser:
 
     p_index = subparsers.add_parser(
         "index",
-        help="Index extracted + raw documents (Sprint 3).",
+        help="Index extracted + raw documents into local FAISS vector store.",
     )
     p_index.add_argument("--input", required=True, help="Input directory to index.")
-    p_index.set_defaults(func=lambda _args: _cmd_not_implemented("index", "Sprint 3"))
+    p_index.set_defaults(func=_cmd_index)
 
     p_ask = subparsers.add_parser(
         "ask",
-        help="Answer questions in JSONL format with grounded citations (Sprint 3).",
+        help="Answer questions in JSONL format with grounded citations.",
     )
     p_ask.add_argument("--questions", required=True, help="Path to questions JSONL file.")
     p_ask.add_argument("--output", required=True, help="Path to output answers JSONL file.")
-    p_ask.set_defaults(func=lambda _args: _cmd_not_implemented("ask", "Sprint 3"))
+    p_ask.set_defaults(func=_cmd_ask)
 
     p_eval = subparsers.add_parser(
         "eval",
