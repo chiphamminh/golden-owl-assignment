@@ -84,6 +84,7 @@
     - Section-based vs fixed-size token chunking (ablation).
   - Record before/after table including **metrics, latency, and cost**.
   - Collect **≥ 5 concrete failure examples** for error analysis.
+  - **Key experiment planned (from Task 1 observation):** Keep **Tesseract OCR** as the honest Task 1 baseline (measurable errors on `pdf_scanned/` & `img/`, e.g., misread phone/email/years like `2016 → 2076`), record those numbers in Sprint 4, then switch to a **local Vision LLM (e.g. `qwen2.5vl`)** in Task 2 to produce a strong Before/After table for `REPORT.md`.
 - **Done criteria:** Reproducible experiment scripts/flags and a clean before/after comparison table explaining why each change helped or did not.
 
 ---

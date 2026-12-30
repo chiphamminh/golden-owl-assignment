@@ -1,0 +1,13 @@
+# Environment & secrets
+.env
+
+# Generated artifacts & caches
+data/cache/
+outputs/
+
+# Python & testing
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/

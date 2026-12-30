@@ -1,0 +1,27 @@
+# Tasks
+
+## 1. Khởi tạo Project Scaffold & Cấu hình Môi trường
+
+- [x] 1.1 Tạo `requirements.txt` (`PyMuPDF`, `pytesseract`, `Pillow`, `requests`, `python-dotenv`, `jsonschema`, `pytest`), `.env.example` (khai báo `OLLAMA_BASE_URL`, `OLLAMA_MODEL`, `OLLAMA_TIMEOUT`, `TESSERACT_CMD`, `OCR_MIN_CHARS_PER_PAGE`, `OCR_DPI`, `PAGE_CACHE_DIR`, `MAX_EXTRACT_RETRIES`) và cập nhật `.gitignore` (bỏ qua `.env`, `data/cache/`, `outputs/`, `.pytest_cache/`, `__pycache__/`); kiểm chứng bằng `pip install -r requirements.txt` và `python -c "import fitz, pytesseract, PIL, requests, dotenv, jsonschema; print('DEPS_OK')"`.
+- [x] 1.2 Tạo khung package `src/__init__.py`, `src/config.py` (nạp `.env` qua `python-dotenv` vào dataclass `Settings` với giá trị mặc định local), `src/parser/__init__.py` và `src/ie/__init__.py`; kiểm chứng bằng `python -c "from src.config import load_settings; s = load_settings(); assert s.ollama_base_url and s.ollama_model; print('CONFIG_OK', s.ollama_model)"`.
+
+## 2. Định danh Resume ID & Document Parser (PyMuPDF + Tesseract + Page Cache)
+
+- [x] 2.1 Triển khai `src/parser/id_utils.py` với `compute_resume_id()` và `discover_resumes()` xử lý thư mục phẳng, quy tắc chống lặp tiền tố (`pdf_`, `img_`, `scan_` trong `pdf_scanned/`), lọc định dạng hỗ trợ (`.pdf`, `.png`, `.jpg`, `.jpeg`) và phát hiện va chạm ID (đồng bộ với `scripts/validate_labels.py`), kèm unit test trong `tests/test_parser.py`; kiểm chứng bằng `pytest tests/test_parser.py -k "id"`.
+- [x] 2.2 Triển khai `src/parser/layout.py` trích xuất block từ `PyMuPDF`, tự động nhận diện trang 1 cột / 2 cột (tách header/footer trải ngang, dò trục chia cột `split_x`, sắp xếp hết cột trái rồi đến cột phải) và giữ số trang `1-based`, kèm unit test kiểm tra không trộn dòng ngang trên bố cục 2 cột giả lập trong `tests/test_parser.py`; kiểm chứng bằng `pytest tests/test_parser.py -k "layout"`.
+- [x] 2.3 Triển khai `src/parser/ocr.py` (`TesseractOCR` hỗ trợ `TESSERACT_CMD`/auto-detect Windows `C:\Program Files\Tesseract-OCR\tesseract.exe`, xử lý ảnh `RGBA` nền trong suốt lên nền trắng RGB trước khi chuyển grayscale, chạy `pytesseract` `--oem 3 --psm 3`) và `src/parser/reader.py` (tự động fallback sang `page.get_pixmap()` + OCR khi trang PDF ít hơn `OCR_MIN_CHARS_PER_PAGE` ký tự, gán `source_type` thuộc `pdf_text` | `pdf_ocr` | `image_ocr`, lưu và đối chiếu cache `<PAGE_CACHE_DIR>/<resume_id>.json` bằng `source_sha256`), kèm test cache hit & invalidation khi đổi nội dung tệp; kiểm chứng bằng `pytest tests/test_parser.py` và lệnh smoke parse đại diện 3 định dạng (`1 pdf`, `1 pdf_scanned`, `1 img`) xác nhận `page >= 1` và `raw_text` không rỗng.
+
+## 3. Information Extraction với Ollama & Schema Validation
+
+- [x] 3.1 Triển khai `src/ie/validator.py` gồm bộ chuẩn hóa deterministic (chỉ giữ key hợp lệ theo `additionalProperties: false`, chuyển chuỗi rỗng ở trường scalar sang `null`, ép `null`/thiếu ở 5 trường mảng gốc và `highlights`/`technologies` sang `[]`, điền đủ khóa bắt buộc của từng sub-object) và bộ kiểm tra `Draft202012Validator` khớp `resume.schema.json`, kèm unit test các ca biên LLM sinh thiếu/dư trường trong `tests/test_ie_validator.py`; kiểm chứng bằng `pytest tests/test_ie_validator.py`.
+- [x] 3.2 Triển khai `src/ie/prompts.py`, `src/ie/ollama_client.py` (gọi `POST {OLLAMA_BASE_URL}/api/chat` với `format="json"`, `temperature=0`, kiểm tra fail-fast với thông báo rõ ràng khi dịch vụ Ollama chưa bật hoặc thiếu model) và `src/ie/extractor.py` (ghép văn bản có đánh dấu phân trang, gọi LLM, chuẩn hóa + validate schema, retry có đính kèm lỗi validation tối đa `MAX_EXTRACT_RETRIES` lần và fallback an toàn hợp lệ schema), kèm unit test mock luồng retry trong `tests/test_ie_validator.py`; kiểm chứng bằng `pytest tests/test_ie_validator.py`.
+
+## 4. Kết nối CLI `run.py` & Xác minh Tích hợp End-to-End
+
+- [x] 4.1 Tạo `run.py` ở thư mục gốc khớp chính xác hợp đồng CLI bắt buộc: hoàn thiện `python run.py extract --input <dir> --output <dir>` (đồng thời khai báo khung parser đúng tên cờ cho `index --input`, `ask --questions --output`, `eval --labels --output` để sẵn sàng cho Sprint 3–4); kiểm chứng giao diện cờ và xử lý lỗi đường dẫn đầu vào không tồn tại bằng `python run.py extract --help` và kiểm tra mã thoát khác `0` khi chạy `python run.py extract --input data/not_found --output outputs/test_err`.
+- [x] 4.2 Chạy kiểm chứng tích hợp toàn bộ corpus: `python run.py extract --input data/resumes --output outputs/extracted`, sau đó xác nhận có đủ 20 tệp `<resume_id>.json` khớp tập ID của `scripts/validate_labels.py`, 100% tệp pass `resume.schema.json`, đủ 20 tệp cache trang trong `PAGE_CACHE_DIR`, và thư mục gốc không bị đụng chạm bằng các lệnh `python -c "import json, pathlib, jsonschema; s=json.loads(pathlib.Path('resume.schema.json').read_text('utf-8')); v=jsonschema.Draft202012Validator(s); files=list(pathlib.Path('outputs/extracted').glob('*.json')); assert len(files)==20, len(files); [v.validate(json.loads(f.read_text('utf-8'))) for f in files]; print('ALL_20_VALID')"` và `git status --short assignments/ data/resumes/`.
+
+## Workflow follow-up
+
+- Sau khi triển khai và chạy pass toàn bộ lệnh kiểm chứng ở trên, chạy `/openspec-archive-change ingestion-and-extraction` để đồng bộ các spec `document-parsing`, `resume-extraction` và bản cập nhật `resume-schema` vào `openspec/specs/`.
+- Chuyển sang Sprint 3 (`/openspec-propose section-indexing-and-rag`) tái sử dụng trực tiếp cache trang `{resume_id, page, raw_text, source_type}` và kết quả JSON đã trích xuất.
