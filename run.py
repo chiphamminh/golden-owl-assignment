@@ -16,6 +16,7 @@ import sys
 from pathlib import Path
 
 from src.config import load_settings
+from src.eval.runner import run_evaluation
 from src.ie.extractor import extract_directory
 from src.rag.indexer import index_directory
 from src.rag.pipeline import answer_questions_file
@@ -68,12 +69,30 @@ def _cmd_ask(args: argparse.Namespace) -> int:
     return 0
 
 
-def _cmd_not_implemented(name: str, sprint: str) -> int:
+def _cmd_eval(args: argparse.Namespace) -> int:
+    settings = load_settings()
+    snapshot_path = Path(args.snapshot) if args.snapshot else None
+    try:
+        report = run_evaluation(
+            labels_dir=Path(args.labels),
+            output_path=Path(args.output),
+            settings=settings,
+            snapshot_path=snapshot_path,
+        )
+    except Exception as exc:
+        print(f"ERROR: {exc}", file=sys.stderr)
+        return 1
+
+    ie_f1 = report["ie"]["f1"]
+    mrr = report["retrieval"]["mrr"]
+    qa_corr = report["qa"]["correctness"]
     print(
-        f"ERROR: '{name}' command is not implemented yet (planned for {sprint}).",
-        file=sys.stderr,
+        f"Done: evaluated IE F1={ie_f1:.4f}, MRR={mrr:.4f}, "
+        f"QA correctness={qa_corr:.4f} -> {args.output}"
     )
-    return 2
+    if snapshot_path is not None:
+        print(f"Snapshot saved -> {snapshot_path}")
+    return 0
 
 
 def build_parser() -> argparse.ArgumentParser:
@@ -107,11 +126,17 @@ def build_parser() -> argparse.ArgumentParser:
 
     p_eval = subparsers.add_parser(
         "eval",
-        help="Evaluate IE, retrieval, and QA metrics against gold labels (Sprint 4).",
+        help="Evaluate IE, retrieval, and QA metrics against gold labels.",
     )
     p_eval.add_argument("--labels", required=True, help="Path to labels directory.")
     p_eval.add_argument("--output", required=True, help="Path to output metrics JSON file.")
-    p_eval.set_defaults(func=lambda _args: _cmd_not_implemented("eval", "Sprint 4"))
+    p_eval.add_argument(
+        "--snapshot",
+        required=False,
+        default=None,
+        help="Optional path to save an identical baseline snapshot JSON file.",
+    )
+    p_eval.set_defaults(func=_cmd_eval)
 
     return parser
 

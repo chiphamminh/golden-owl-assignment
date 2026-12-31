@@ -57,17 +57,20 @@
 
 ---
 
-## Sprint 4 — Evaluation Suite (Task 1 Baseline)
+## Sprint 4 — Evaluation Suite (Task 1 Baseline) — DONE
 - **Target:** Day 2 (evening) — ~2–3 hours
 - **OpenSpec change:** `evaluation-suite`
 - **Scope:**
-  - Implement `src/eval/` and wire up `python run.py eval --labels labels/ --output metrics.json`.
-  - Compute deterministic metrics:
-    - **IE:** field-level Precision, Recall, F1.
-    - **Retrieval:** Recall@K and MRR.
-    - **QA:** answer correctness, citation accuracy, refusal rate on unanswerable questions.
-  - Document exact formulas (and manual validation on ≥ 10 items if using LLM-as-judge).
-  - Snapshot baseline metrics from Task 1 into `results/baseline_metrics.json`.
+  - Implemented `src/eval/` (`normalize.py`, `ie_metrics.py`, `rag_metrics.py`, `runner.py`) and wired up `python run.py eval --labels labels/ --output metrics.json` (plus optional `--snapshot`).
+  - Computed deterministic metrics (`54 passed` unit tests):
+    - **IE (12/20 resumes scored):** `P=0.8093`, `R=0.7052`, `F1=0.7537` (weakest: `experience F1=0.6969`, `email F1=0.7000`, `projects F1=0.7494`, `skills F1=0.7544`).
+    - **Retrieval (17 answerable):** `Recall@1=0.6373`, `Recall@3=0.8529`, `Recall@5=0.9118`, `Recall@10=1.0000`, `MRR=0.9202`.
+    - **QA (20 questions):** `correctness=0.5294` (9/17, `mean_token_f1=0.5294`), `citation_accuracy=0.8125` (26/32), `refusal_rate=0.6667` (2/3), `false_refusal_rate=0.0588` (1/17).
+  - Documented exact formulas and baseline snapshot in `results/baseline_metrics.json` (identical to `metrics.json`).
+  - **Weakest components for Sprint 5 (Task 2):**
+    1. **QA correctness (`0.5294`)** and **refusal rate (`0.6667`, 2/3)** — generation/prompting/grounding quality (note: token-F1 ≥ 0.5 also penalizes concise paraphrases; inspect real failures in Sprint 5).
+    2. **IE `experience` (`F1=0.6969`, `R=0.6308`) and `email` (`0.7000`, 7/10)** — extraction recall and Tesseract OCR errors on scanned/image resumes.
+    3. **Retrieval `Recall@1` (`0.6373`)** — room for Hybrid BM25+Dense or reranker, even though `Recall@10=1.0`.
 - **Done criteria:** Single command `python run.py eval --labels labels/ --output metrics.json` reproduces all reported Task 1 numbers cleanly.
 
 ---
