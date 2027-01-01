@@ -19,7 +19,7 @@ class Settings:
     """Runtime settings loaded from environment variables / `.env`."""
 
     ollama_base_url: str = "http://localhost:11434"
-    ollama_model: str = "qwen2.5:3b"
+    ollama_model: str = "llama3.2:latest"
     ollama_timeout: int = 180
     tesseract_cmd: str | None = None
     ocr_min_chars_per_page: int = 40
@@ -117,7 +117,7 @@ def load_settings(env_path: Path | None = None) -> Settings:
     embedding_model = (os.getenv("EMBEDDING_MODEL") or "").strip() or "BAAI/bge-small-en-v1.5"
     jd_raw = (os.getenv("JOB_DESCRIPTION_PATH") or "").strip() or "data/job_description.md"
     base_url = (os.getenv("OLLAMA_BASE_URL") or "").strip().rstrip("/") or "http://localhost:11434"
-    model = (os.getenv("OLLAMA_MODEL") or "").strip() or "qwen2.5:3b"
+    model = (os.getenv("OLLAMA_MODEL") or "").strip() or "llama3.2:latest"
     vision_model = (os.getenv("VISION_OCR_MODEL") or "").strip() or "qwen3-vl:2b"
 
     return Settings(
