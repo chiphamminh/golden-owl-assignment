@@ -1,0 +1,27 @@
+{
+  "name": "Robert Smith",
+  "email": "info@qwikresume.com",
+  "phone": "(123)-456-7899",
+  "education": [],
+  "experience": [
+    {
+      "title": "Information Technology Specialist (Intern)",
+      "company": "ABC Corporation",
+      "start_date": "June 2013",
+      "end_date": "September 2014",
+      "location": null,
+      "highlights": []
+    }
+  ],
+  "skills": [
+    "Networking",
+    "Microsoft Office",
+    "Management",
+    "Client-server multi-user system support",
+    "Network administration",
+    "Software Installation",
+    "Networking"
+  ],
+  "projects": [],
+  "certifications": []
+}

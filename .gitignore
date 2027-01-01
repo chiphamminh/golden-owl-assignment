@@ -3,7 +3,10 @@
 
 # Generated artifacts & caches
 data/cache/
-outputs/
+data/experiments/
+outputs/*
+!outputs/extracted/
+!outputs/answers.jsonl
 
 # Python & testing
 __pycache__/

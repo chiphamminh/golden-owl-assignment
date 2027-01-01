@@ -1,0 +1,104 @@
+{
+  "name": "VO THI HONG NHUNG",
+  "email": "hongnhung volbeckendiigmailcam",
+  "phone": "+84 BBS 554 2047",
+  "education": [
+    {
+      "degree": "Bachelor of Information Systems",
+      "institution": "Ho Chi Minh City University of Economics and Finance (UEF)",
+      "start_date": "2013-2017",
+      "end_date": null,
+      "gpa": null
+    }
+  ],
+  "experience": [
+    {
+      "title": "Senior Java Developer",
+      "company": "Sun Life Vietnam Insurance",
+      "start_date": "May 2020",
+      "end_date": null,
+      "location": null,
+      "highlights": [
+        "Developed and maintained policyholder management APIs (Java 17, Spring Boot) serving SO0K customers",
+        "Designed Kafka-based event pipeline for policy lifecycle events",
+        "Implemented Spring Security with OIDC/Keycloak integration",
+        "Led the migration of 3 legacy SOAP services to REST microservices",
+        "Trained 3 junior developers on Spring ecosystem and REST best practices"
+      ]
+    },
+    {
+      "title": "Java Developer",
+      "company": "CMC Technology & Solution",
+      "start_date": "Aug 2017",
+      "end_date": "Apr 2020",
+      "location": null,
+      "highlights": [
+        "Delivered Java EE backend components for a healthcare management platform",
+        "Optimised slow SOL queries on a MySOL database",
+        "Implemented audit logging and data masking for PHI fields",
+        "Participated in sprint planning and retrospectives"
+      ]
+    }
+  ],
+  "skills": [
+    "Java 17",
+    "Java 11",
+    "SOL",
+    "Spring Boot",
+    "Spring MVC",
+    "Spring Security",
+    "Spring Data JPA",
+    "Apache Kafka",
+    "AWS S05",
+    "PostoreSOL",
+    "MySQL",
+    "Redis",
+    "ELK Stack",
+    "Prometheus",
+    "Grafana",
+    "Docker",
+    "Kubernetes",
+    "Helm",
+    "Jankins",
+    "GitHub Actions"
+  ],
+  "projects": [
+    {
+      "name": "Claims Processing Automation",
+      "description": null,
+      "technologies": [
+        "Spring Batch",
+        "rule-engine integration",
+        "Java 17"
+      ],
+      "url": null
+    },
+    {
+      "name": "Patient Data AP!",
+      "description": null,
+      "technologies": [
+        "Spring Batch",
+        "HL? FHIR-compliant REST APIs",
+        "Java 17"
+      ],
+      "url": null
+    }
+  ],
+  "certifications": [
+    {
+      "name": "TOEIC 820/990",
+      "issuer": "IIG Vietnam",
+      "date": "Aug 2023"
+    },
+    {
+      "name": "Oracle Certified Associate: Java SE & Programmer (OCA Java 8)",
+      "issuer": "Oracle",
+      "date": "Jan 2079"
+    },
+    {
+      "name": "AWS Certified Solutions Architect - Associate (SAA-CO3)",
+      "issuer": "AWS",
+      "date": "Now 2023"
+    }
+  ]
+}

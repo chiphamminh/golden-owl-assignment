@@ -1,0 +1,62 @@
+{
+  "name": "Alina Rudimenko",
+  "email": "alna.rucimenko@gmad.com",
+  "phone": "718-708-1622",
+  "education": [
+    {
+      "degree": "BA in Network Administration",
+      "institution": "City University of New York",
+      "start_date": "2007-09",
+      "end_date": "2012-05",
+      "gpa": "3.9"
+    }
+  ],
+  "experience": [
+    {
+      "title": "IT Consultant",
+      "company": "Lansing",
+      "start_date": "2015-01",
+      "end_date": "2017-12",
+      "location": "AWS, New York, NY",
+      "highlights": [
+        "identified new parts-ordering solution, led to 17% wait time reduction",
+        "assisted IT director with admin apps, reducing workload by 199"
+      ]
+    },
+    {
+      "title": "Help Desk Agent",
+      "company": "The Kal Center",
+      "start_date": null,
+      "end_date": null,
+      "location": "New York, NY",
+      "highlights": [
+        "identified ticketing management solution, led to 18% queue reduction",
+        "assisted IT manager with updates, reducing workload by 499"
+      ]
+    }
+  ],
+  "skills": [],
+  "projects": [],
+  "certifications": [
+    {
+      "name": "Citrix Certified Enterprise Engineer",
+      "issuer": "Advanced",
+      "date": "2014-08"
+    },
+    {
+      "name": "CompTIA A+, CompTIA Network+, and CompTIA Security+ Certifications",
+      "issuer": "CompTiA",
+      "date": "2014-08"
+    },
+    {
+      "name": "Microsoft Certified Technology Specialist",
+      "issuer": "Microsoft",
+      "date": "2014-08"
+    },
+    {
+      "name": "VMware Certified Design Expert (VCOX)",
+      "issuer": "VMware",
+      "date": "2014-08"
+    }
+  ]
+}

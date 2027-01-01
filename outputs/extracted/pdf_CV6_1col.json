@@ -1,0 +1,123 @@
+{
+  "name": "Le Van Hoang",
+  "email": "levanhoang.java@gmail.com",
+  "phone": "+84 909 183 562",
+  "education": [
+    {
+      "degree": "B.Eng. Software Engineering",
+      "institution": "Ho Chi Minh City University of Technology",
+      "start_date": "2009",
+      "end_date": "2014",
+      "gpa": null
+    }
+  ],
+  "experience": [
+    {
+      "title": "Senior Java Developer",
+      "company": "VPBank NEO",
+      "start_date": "Sep 2018",
+      "end_date": null,
+      "location": "Ho Chi Minh City",
+      "highlights": [
+        "Designed RESTful and event-driven microservices for digital banking products serving 1.2M active users; ensured 99.9% uptime SLA.",
+        "Led migration of core loan-processing module from Java 8 monolith to 5 Java 17 Spring Boot microservices, delivering on schedule with zero data loss.",
+        "Implemented distributed transaction management using the saga orchestration pattern, coordinating 6 services across the loan origination flow.",
+        "Established coding standards and PR review guidelines; introduced architecture review process for all changes affecting cross-service contracts.",
+        "Mentored 5 junior and mid-level developers through pair programming, code reviews, and monthly system design study groups.",
+        "Configured Kubernetes deployments with Helm charts, HPA rules, and resource limits; reduced pod OOMKill incidents by 80%"
+      ]
+    },
+    {
+      "title": "Java Developer",
+      "company": "VNG Corporation",
+      "start_date": "Jan 2014",
+      "end_date": "Aug 2018",
+      "location": "Ho Chi Minh City",
+      "highlights": [
+        "Built and maintained backend services for Zalo Pay's merchant integration APIs using Spring Boot, handling 300K daily API calls.",
+        "Integrated Apache Kafka for asynchronous payment-notification pipelines; designed consumer group topology to support parallel processing by merchant category.",
+        "Tuned PostgreSQL query plans for settlement reports; reduced report generation time from 8 minutes to 40 seconds through index strategy and materialised views.",
+        "Implemented Spring Security with role-based access control (RBAC) and rate-limiting middleware for the merchant API gateway.",
+        "Participated in on-call rotation; documented runbooks for the 10 most common production incidents."
+      ]
+    }
+  ],
+  "skills": [
+    "Java 17",
+    "Java 11",
+    "SQL",
+    "Bash",
+    "Spring Boot 3",
+    "Spring MVC",
+    "Spring Cloud",
+    "Spring Batch",
+    "Spring Security",
+    "Spring WebFlux",
+    "Project Reactor",
+    "Apache Kafka",
+    "ActiveMQ",
+    "MySQL",
+    "PostgreSQL",
+    "Redis",
+    "MongoDB",
+    "Prometheus",
+    "Grafana",
+    "ELK Stack",
+    "Docker",
+    "Kubernetes",
+    "Helm charts",
+    "Rancher",
+    "AWS",
+    "GCP",
+    "Jenkins",
+    "GitHub Actions",
+    "GitLab CI",
+    "SonarQube",
+    "Microservices",
+    "Event-sourcing",
+    "Saga pattern",
+    "CQRS"
+  ],
+  "projects": [
+    {
+      "name": "Credit Scoring Microservice",
+      "description": null,
+      "technologies": [
+        "Spring Boot",
+        "Kafka"
+      ],
+      "url": null
+    },
+    {
+      "name": "Batch Loan Disbursement System",
+      "description": null,
+      "technologies": [
+        "Spring Batch",
+        "Java 17"
+      ],
+      "url": null
+    }
+  ],
+  "certifications": [
+    {
+      "name": "TOEIC L&R",
+      "issuer": "IIG Vietnam",
+      "date": "May 2023"
+    },
+    {
+      "name": "OCP Java SE 11 Developer",
+      "issuer": "Oracle Corporation",
+      "date": "Feb 2021"
+    },
+    {
+      "name": "AWS Certified Developer – Associate (DVA-C02)",
+      "issuer": "Amazon Web Services",
+      "date": "Jul 2022"
+    },
+    {
+      "name": "Certified Kubernetes Administrator (CKA)",
+      "issuer": "CNCF",
+      "date": "Dec 2022"
+    }
+  ]
+}

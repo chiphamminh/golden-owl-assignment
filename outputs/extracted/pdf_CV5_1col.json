@@ -1,0 +1,115 @@
+{
+  "name": "TRAN THI BICH THUY",
+  "email": "bichthuy.tran@outlook.com",
+  "phone": "+84 938 271 445",
+  "education": [
+    {
+      "degree": "Bachelor of Information Technology",
+      "institution": "UNIVERSITY OF INFORMATION TECHNOLOGY",
+      "start_date": "2011",
+      "end_date": "2015",
+      "gpa": null
+    }
+  ],
+  "experience": [
+    {
+      "title": "Senior Backend Engineer",
+      "company": "TIKI CORPORATION",
+      "start_date": "03/2019",
+      "end_date": null,
+      "location": "Ho Chi Minh City",
+      "highlights": [
+        "Led backend design for the Promotions domain serving 2M+ concurrent users during flash sales",
+        "Defined and published ADRs for saga pattern adoption across 5 teams",
+        "Implemented OpenTelemetry instrumentation across 18 microservices",
+        "Migrated services from Java 11 to Java 17, enabling Virtual Threads for I/O-bound workloads",
+        "Managed Kafka cluster health: tuned consumer group lag, implemented dead-letter topic strategy"
+      ]
+    },
+    {
+      "title": "Java Developer",
+      "company": "NASHTECH (HARVEY NASH VIETNAM)",
+      "start_date": "07/2015",
+      "end_date": "02/2019",
+      "location": null,
+      "highlights": [
+        "Built RESTful microservices for a UK retail client using Spring Boot, Hibernate, and PostgreSQL",
+        "Introduced Spring Security OAuth2 and JWT token management",
+        "Wrote JMeter load test scripts; identified and resolved N+1 query issues",
+        "Set up Jenkins CI/CD pipeline with automated unit, integration, and contract (Pact) tests"
+      ]
+    }
+  ],
+  "skills": [
+    "Java 17",
+    "Spring Boot 3",
+    "Spring WebFlux (reactive)",
+    "Spring Cloud",
+    "Spring Security",
+    "Apache Kafka",
+    "AWS SQS/SNS",
+    "PostgreSQL",
+    "DynamoDB",
+    "Redis Cluster",
+    "Cassandra",
+    "Prometheus",
+    "Grafana",
+    "ELK Stack",
+    "AWS CloudWatch",
+    "OpenTelemetry",
+    "Docker",
+    "Kubernetes",
+    "Helm 3",
+    "Kustomize",
+    "EKS",
+    "Terraform",
+    "CDK",
+    "GitLab CI",
+    "GitHub Actions",
+    "ArgoCD",
+    "Nexus"
+  ],
+  "projects": [
+    {
+      "name": "Loyalty Points Engine",
+      "description": null,
+      "technologies": [
+        "AWS (Lambda + Kinesis + DynamoDB)",
+        "Grafana",
+        "Error-budget alerts"
+      ],
+      "url": null
+    },
+    {
+      "name": "Multi-region Kafka Replication",
+      "description": null,
+      "technologies": [
+        "Kafka MirrorMaker 2",
+        "ADR covering RPO/RTO trade-offs and partition rebalancing strategy"
+      ],
+      "url": null
+    }
+  ],
+  "certifications": [
+    {
+      "name": "Oracle Certified Professional: Java SE 17 Developer (OCP Java 17)",
+      "issuer": "Oracle",
+      "date": "06/2023"
+    },
+    {
+      "name": "Certified Kubernetes Application Developer (CKAD)",
+      "issuer": "CNCF",
+      "date": "04/2023"
+    },
+    {
+      "name": "TOEIC 930/990",
+      "issuer": "IIG Vietnam",
+      "date": "10/2022"
+    },
+    {
+      "name": "AWS Certified Solutions Architect - Associate (SAA-C03)",
+      "issuer": "AWS",
+      "date": "09/2022"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+# Environment & secrets
+.env
+
+# Virtual environments & Python caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Version control & local tooling
+.git/
+.agents/
+
+# Local caches & experiment scratch outputs
+data/cache/
+data/experiments/
+outputs/*
+!outputs/extracted/
+!outputs/answers.jsonl

@@ -1,0 +1,121 @@
+{
+  "name": "Oswin Faircloth",
+  "email": "oswin.faircloth@example.com",
+  "phone": "+1 555-0174",
+  "education": [
+    {
+      "degree": "MSc in Distributed Software Systems",
+      "institution": "Westmarch institute of Technology, Edinburgh, UK",
+      "start_date": "2009",
+      "end_date": "2012",
+      "gpa": null
+    },
+    {
+      "degree": "BSc in Computer Science",
+      "institution": "Coléndge Universty, Carded, Germany",
+      "start_date": "2004",
+      "end_date": "2009",
+      "gpa": null
+    },
+    {
+      "degree": "Diploma in Software Engineering Foundations",
+      "institution": "Halloway Polylectwic Cofege, Sunderland, United Kingdom",
+      "start_date": "2002",
+      "end_date": "2005",
+      "gpa": null
+    }
+  ],
+  "experience": [
+    {
+      "title": "Senior Solution Architect",
+      "company": "Marlowe Brightford",
+      "start_date": "2025",
+      "end_date": null,
+      "location": "Leeds, UK",
+      "highlights": [
+        "defined service boundaries and guided engineers through tricky integration decisions",
+        "ran the design review forum and acted as the technical counterpart to product leadership on roadmap feasibility"
+      ]
+    },
+    {
+      "title": "Solution Architect",
+      "company": "Quillane Digital",
+      "start_date": "2021",
+      "end_date": "2023",
+      "location": "Birmingham, UK",
+      "highlights": [
+        "balanced strict reliability requirements against an aggressive delivery schedule",
+        "introduced a lightweight decision-record practice that gave teams a shared memory of why the system looks the way it does"
+      ]
+    },
+    {
+      "title": "Lead Software Architect",
+      "company": "Saulkains Tehno",
+      "start_date": "2019",
+      "end_date": "2021",
+      "location": "Riga, Latvia",
+      "highlights": [
+        "architected the core services for a regional fintech product and mentored local engineers as the team scaled",
+        "drove a phased decomposition of an aging monolith without ever stopping feature delivery"
+      ]
+    },
+    {
+      "title": "Principal Engineer",
+      "company": "Detherow Cloud Works",
+      "start_date": "2017",
+      "end_date": "2019",
+      "location": "Bristol, UK",
+      "highlights": [
+        "set patterns for how services communicated and were deployed",
+        "tuned vague non-functional wishes into concrete, testable requirements"
+      ]
+    },
+    {
+      "title": "Senior Backend Engineer",
+      "company": "Penhaliow Now",
+      "start_date": "2014",
+      "end_date": "2017",
+      "location": "Manchester, England",
+      "highlights": [
+        "built and operated the backend for a high-traffic consumer service",
+        "gradually moved into design leadership as the team grew and the architecture needed a steady hand"
+      ]
+    },
+    {
+      "title": "Software Engineer",
+      "company": "Greywater Interactive",
+      "start_date": "2014",
+      "end_date": "2015",
+      "location": "Nowcastie, England",
+      "highlights": [
+        "delivered features across the stack for an early-stage product",
+        "helped shape the first real deployment pipeline"
+      ]
+    }
+  ],
+  "skills": [],
+  "projects": [
+    {
+      "name": "Settlement Ledger Modernisation",
+      "description": null,
+      "technologies": [
+        "Python",
+        "Scata",
+        "Gitab"
+      ],
+      "url": null
+    },
+    {
+      "name": "Adaptive Course Delivery Frontend",
+      "description": null,
+      "technologies": [
+        "Golang",
+        "C",
+        "Scala",
+        "Agie Scrum"
+      ],
+      "url": null
+    }
+  ],
+  "certifications": []
+}

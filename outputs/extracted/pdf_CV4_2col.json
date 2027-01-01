@@ -1,0 +1,58 @@
+{
+  "name": "Robert Smith",
+  "email": "nPoeqwikreasume com",
+  "phone": "(123)-456-73899",
+  "education": [
+    {
+      "degree": null,
+      "institution": null,
+      "start_date": null,
+      "end_date": null,
+      "gpa": null
+    }
+  ],
+  "experience": [
+    {
+      "title": "Information Technology Specialist (Intern)",
+      "company": "ABC Corporation",
+      "start_date": "September 2015",
+      "end_date": "Present",
+      "location": null,
+      "highlights": [
+        "Supporting and maintaining computers operating systems/software",
+        "Updating invall of the technology-enhanced classrooms on campus",
+        "Helping build and maintain servers to deploy Windows Operating Systems to over 600 computers",
+        "Creating, malntalning, prioritizing, scheduling and cormunicating a list of tasks ta be completed to Director and/or Zone Leader at a minirum of a monthly basis",
+        "Developing specifications for a varlety of technology projects"
+      ]
+    },
+    {
+      "title": "Information Technology Specialist",
+      "company": "ABC Corporation",
+      "start_date": "June 2013",
+      "end_date": "September 2014",
+      "location": null,
+      "highlights": [
+        "Understood the customer environment, both current, and future needs",
+        "Communicated effectively, both in-person and on the phone, with customers, other support service agencies and vendors, at all lewls",
+        "Developed and maintained systems documentation utilizing SharePoint, typically for multiple customers andor sites",
+        "Established and maintained effective working relationships with customers, staff, and vendors",
+        "Handled sensitive and privileged information with the highest degree of confidentiality and intedqrity"
+      ]
+    }
+  ],
+  "skills": [
+    "Networking",
+    "Microsoft",
+    "Office",
+    "Management",
+    "Leadership",
+    "Development",
+    "Security",
+    "Office Administration",
+    "Software Installation And",
+    "Networking"
+  ],
+  "projects": [],
+  "certifications": []
+}

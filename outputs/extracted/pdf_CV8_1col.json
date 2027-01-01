@@ -1,0 +1,122 @@
+{
+  "name": "Bui Thi Ngoc Tram",
+  "email": "ngoctram.bui.dev@gmail.com",
+  "phone": "+84 869 775 430",
+  "education": [
+    {
+      "degree": "Bachelor of Information Technology",
+      "institution": "Ho Chi Minh City University of Information Technology (UIT)",
+      "start_date": "2011",
+      "end_date": "2015",
+      "gpa": null
+    }
+  ],
+  "experience": [
+    {
+      "title": "Senior .NET / Backend Developer / Team Lead",
+      "company": "Fossil Group Vietnam (Fossil Inc.)",
+      "start_date": "Mar 2019",
+      "end_date": "Present",
+      "location": "Ho Chi Minh City",
+      "highlights": [
+        "Designed CQRS and event-sourcing architecture using Azure Service Bus, reducing coupling between 9 bounded contexts.",
+        "Managed Kubernetes (AKS) deployments with Helm charts; configured HPA, PodDisruptionBudgets, and resource limits for 15 microservices.",
+        "Defined and tracked SLO/SLI dashboards in Azure Monitor; maintained 99.9% availability SLA for order processing services."
+      ]
+    },
+    {
+      "title": ".NET Backend Developer",
+      "company": "Bosch Vietnam (Bosch Global Software Technologies)",
+      "start_date": "Jan 2015",
+      "end_date": "Feb 2019",
+      "location": "Ho Chi Minh City",
+      "highlights": [
+        "Developed ASP.NET Web API backend components for Bosch industrial IoT platform, processing connected-device telemetry at scale.",
+        "Implemented a CAP-theorem-informed distributed caching strategy using Redis and SQL Server for device configuration data.",
+        "Built RabbitMQ consumer workers for real-time device event processing; designed dead-letter queue (DLQ) strategy for poison-message handling.",
+        "Optimised SQL Server query plans (indexed views, covering indexes, query plan analysis), reducing report generation time by 70%.",
+        "Conducted code reviews and knowledge-sharing sessions on SOLID principles and clean architecture for a 10-person team."
+      ]
+    }
+  ],
+  "skills": [
+    "C# 10",
+    "ASP.NET Core 6/8",
+    "Entity Framework Core",
+    ".NET Worker Services",
+    "Java 17",
+    "Spring Boot 3",
+    "Spring Data JPA",
+    "SQL Server",
+    "PostgreSQL",
+    "CosmosDB",
+    "Redis",
+    "Azure Service Bus",
+    "RabbitMQ",
+    "Apache Kafka",
+    "Azure Monitor",
+    "Application Insights",
+    "Prometheus",
+    "Grafana",
+    "Docker",
+    "Kubernetes",
+    "Helm charts",
+    "Azure DevOps",
+    "GitHub Actions",
+    "Octopus Deploy",
+    "Microservices",
+    "CQRS",
+    "Event-driven",
+    "DDD",
+    "CAP theorem"
+  ],
+  "projects": [
+    {
+      "name": "Order Orchestration Service (Java)",
+      "description": null,
+      "technologies": [
+        "Spring Boot",
+        "Spring Data JPA",
+        "PostgreSQL"
+      ],
+      "url": null
+    },
+    {
+      "name": "Azure Event Hub to Kafka Migration",
+      "description": null,
+      "technologies": [
+        "Azure Service Bus",
+        "Apache Kafka",
+        "AKS"
+      ],
+      "url": null
+    }
+  ],
+  "certifications": [
+    {
+      "name": "Microsoft Azure Solutions Architect Expert (AZ-305)",
+      "issuer": "Microsoft",
+      "date": "2022"
+    },
+    {
+      "name": "Google Cloud Professional Data Engineer",
+      "issuer": "Google Cloud",
+      "date": "2022"
+    },
+    {
+      "name": "Confluent Certified Developer for Apache Kafka (CCDAK)",
+      "issuer": "Confluent Inc.",
+      "date": "2022"
+    },
+    {
+      "name": "Certified Kubernetes Application Developer (CKAD)",
+      "issuer": "CNCF",
+      "date": "2023"
+    },
+    {
+      "name": "IELTS Academic — Band 6.5",
+      "issuer": "IDP Vietnam",
+      "date": "2021"
+    }
+  ]
+}

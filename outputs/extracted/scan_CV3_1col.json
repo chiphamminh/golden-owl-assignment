@@ -1,0 +1,107 @@
+{
+  "name": "TRUONG THANH PHONG",
+  "email": "truong thanh.phong@lhemeiq.com",
+  "phone": "+84 903 228 641",
+  "education": [
+    {
+      "degree": "Bachelor of Software Engineering",
+      "institution": "RMIT University Vietnam",
+      "start_date": "2014",
+      "end_date": "2016",
+      "gpa": null
+    }
+  ],
+  "experience": [
+    {
+      "title": "Java Full-Stack Developer",
+      "company": "Rikkeisoft",
+      "start_date": "Chet 2020",
+      "end_date": "Present",
+      "location": "Ho Chi Minh City",
+      "highlights": [
+        "Developed Spring Boot REST APs and Angular frontends for Japanese enterprise clients",
+        "Implemented Spring Security O1DC authentication and fine-grained role-based authorisation",
+        "Set up GitHub Actions CI pipeline with unit tests, SonarQube analysis, and Docker image build"
+      ]
+    },
+    {
+      "title": "Junior Java Developer",
+      "company": "TMA Solutions",
+      "start_date": "Jul 2016",
+      "end_date": "Sep 2020",
+      "location": "Ho Chi Minh City",
+      "highlights": [
+        "Developed RESTful backend modules for a WS telecom client billing system",
+        "Wrote PL/SQL scripts for monthly invoice generation processing",
+        "Built Angular 8 UI components for the customer self-service portal"
+      ]
+    }
+  ],
+  "skills": [
+    "Java 17",
+    "TypeScript",
+    "JavaSonpt",
+    "SCL",
+    "Spring Boot",
+    "Spring MVC",
+    "Spring Security",
+    "Spring Data JPA",
+    "Hibemate",
+    "Angular 16",
+    "React",
+    "HTMLS",
+    "CSS3",
+    "Bootstrap",
+    "Rabin",
+    "Apache Kafka",
+    "MySQL",
+    "PostgreSQL",
+    "MongoDB",
+    "Redis",
+    "ELK Stack",
+    "AWS CloudWatch",
+    "Docker",
+    "Kubernetes",
+    "Jenkins",
+    "GitHub Actions"
+  ],
+  "projects": [
+    {
+      "name": "ERP Inventory Module",
+      "description": null,
+      "technologies": [
+        "Spring Boot",
+        "MySQL",
+        "Angular"
+      ],
+      "url": null
+    },
+    {
+      "name": "Customer Portal Redesign",
+      "description": null,
+      "technologies": [
+        "Angular",
+        "Spring Boot",
+        "MySQL"
+      ],
+      "url": null
+    }
+  ],
+  "certifications": [
+    {
+      "name": "TOEIC 620/900",
+      "issuer": null,
+      "date": null
+    },
+    {
+      "name": "Oracle Certified Associate: Java SE 8 Programmer (OCA Java)",
+      "issuer": "Oracle",
+      "date": "Mar 2018"
+    },
+    {
+      "name": "AWS Certified Cloud Practitioner (CLF-CO2)",
+      "issuer": "Amazon Web Services",
+      "date": "Dec 2022"
+    }
+  ]
+}

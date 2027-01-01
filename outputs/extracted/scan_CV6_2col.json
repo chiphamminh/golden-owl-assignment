@@ -1,0 +1,85 @@
+{
+  "name": "Dashiell Voorhees",
+  "email": "dashiell vooeheesghexample.com",
+  "phone": "555-0155",
+  "education": [
+    {
+      "degree": "Bachelor of Science in Management information Systems",
+      "institution": "Hollowmernd State University, Columbus, Latvia",
+      "start_date": "2018",
+      "end_date": "2071",
+      "gpa": null
+    },
+    {
+      "degree": "Associate of Science in Business Administration",
+      "institution": "Stourbridge Community Collage, Dayton, US",
+      "start_date": "2016",
+      "end_date": "2078",
+      "gpa": null
+    },
+    {
+      "degree": "Diploma in Systems and Process Analysis",
+      "institution": "Vanderkamp Technical Institute, Cincinnati, US",
+      "start_date": "2012",
+      "end_date": "2016",
+      "gpa": null
+    }
+  ],
+  "experience": [
+    {
+      "title": "System Analyst",
+      "company": "Marrowgate Logistics Group",
+      "start_date": "Sep 2024",
+      "end_date": "Present",
+      "location": "Columbus, US",
+      "highlights": [
+        "Gather and document business requirements",
+        "Translate business requirements into functional specifications",
+        "Maintain the traceability matrix",
+        "Reduce rawork on releases",
+        "Clantying acceptance before build begins"
+      ]
+    },
+    {
+      "title": "Junior Business Systems Analyst",
+      "company": "Pinewright Mutual",
+      "start_date": "Jul 2022",
+      "end_date": "Sep 2024",
+      "location": "Gaiarinaii, US",
+      "highlights": [
+        "Supported the claims platform team",
+        "Maped existing process flaws",
+        "Identified gaps between departments",
+        "Authored user sessions",
+        "Ran validation sessions with end users"
+      ]
+    },
+    {
+      "title": "Requirements Analyst Associate",
+      "company": "Aldercrest Retail",
+      "start_date": "Dec 2022",
+      "end_date": "Jun 2023",
+      "location": "Dayton, USA",
+      "highlights": [
+        "Assisted senior analysts in capturing requirements",
+        "Documented the 45-i6 and to-be slates",
+        "Prepared data mapping templates",
+        "Coordinated review meetings",
+        "Confirmed scope with merchandising stakeholders"
+      ]
+    }
+  ],
+  "skills": [
+    "Fuby",
+    "Aigine",
+    "Peal",
+    "Posigresql",
+    "Docker",
+    "ASP NET 45+",
+    "Linus",
+    "Python",
+    "a hy SQL"
+  ],
+  "projects": [],
+  "certifications": []
+}

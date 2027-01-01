@@ -1,0 +1,100 @@
+{
+  "name": "PHAM MINH CHI",
+  "email": "chi12345pham@gmail.com",
+  "phone": "+84 943 869 063",
+  "education": [
+    {
+      "degree": "GPA: 3.5/4.0 (Equivalent to 8.5 / 10)",
+      "institution": "UTH University",
+      "start_date": "Sep 2023",
+      "end_date": null,
+      "gpa": "3.5/4.0"
+    }
+  ],
+  "experience": [
+    {
+      "title": "Java Developer Intern",
+      "company": "S3 Corp",
+      "start_date": "Sep 2025",
+      "end_date": "Dec 2025",
+      "location": "Ho Chi Minh City, Vietnam",
+      "highlights": [
+        "Acquired hands-on experience in the software development lifecycle (SDLC)",
+        "Developed core backend functionalities and RESTful APIs using Java and Spring Boot",
+        "Utilized Git/GitHub for source code management and collaborated with mentors to review code and optimize database queries",
+        "Containerized the application components using Docker and successfully deployed the system infrastructure onto Railway for staging/production environments",
+        "Researched modern technologies (AI, RAG) to integrate into practical solutions"
+      ]
+    }
+  ],
+  "skills": [
+    "Core Java / OOP",
+    "Spring Boot",
+    "RESTful API",
+    "Python / FastAPI",
+    "RAG",
+    "LangChain / LlamaIndex",
+    "Vector Database",
+    "MySQL / PostgreSQL / Redis",
+    "Docker",
+    "Postman",
+    "Git / GitHub",
+    "RabbitMQ / NATS",
+    "AI chatbots / coding assistants",
+    "NET/C# or Golang development environments"
+  ],
+  "projects": [
+    {
+      "name": "CV REVIEW SYSTEM",
+      "description": "A two-way intelligent recruitment platform",
+      "technologies": [
+        "Java",
+        "Spring Boot",
+        "Spring Security",
+        "Python",
+        "FastAPI",
+        "RAG",
+        "LangChain/LlamaIndex",
+        "Vector Database",
+        "RabbitMQ",
+        "MySQL"
+      ],
+      "url": null
+    },
+    {
+      "name": "SMART ATTENDANCE SYSTEM",
+      "description": "A smart attendance system verifying student identity and class location in real-time via QR code scanning and face recognition across multiple buildings and schedules",
+      "technologies": [
+        "Java",
+        "Spring Boot",
+        "Spring Security",
+        "Python (DeepFace)",
+        "PostgreSQL",
+        "Redis",
+        "NATS",
+        "Eureka",
+        "API Gateway",
+        "WebSocket"
+      ],
+      "url": null
+    },
+    {
+      "name": "LAUNDRY MANAGEMENT SYSTEM",
+      "description": "A laundry shop management application built as a monolithic Spring Boot project",
+      "technologies": [
+        "Spring Boot",
+        "MySQL",
+        "JPA/Hibernate",
+        "Casso API"
+      ],
+      "url": null
+    }
+  ],
+  "certifications": [
+    {
+      "name": null,
+      "issuer": null,
+      "date": null
+    }
+  ]
+}

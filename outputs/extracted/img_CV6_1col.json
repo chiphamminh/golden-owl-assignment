@@ -1,0 +1,48 @@
+{
+  "name": "Robert Smith",
+  "email": "InfoGawikresume,corm",
+  "phone": "(123) 456 78 99",
+  "education": [
+    {
+      "degree": "BS",
+      "institution": "Jefferson Community College",
+      "start_date": "2011",
+      "end_date": null,
+      "gpa": null
+    }
+  ],
+  "experience": [
+    {
+      "title": "Principal Information Technology Specialist",
+      "company": "ABC Corporation",
+      "start_date": "September 2006",
+      "end_date": "July 2010",
+      "location": null,
+      "highlights": []
+    },
+    {
+      "title": "Information Technology Specialist II",
+      "company": "ABC Corporation",
+      "start_date": "January 2011",
+      "end_date": null,
+      "location": null,
+      "highlights": []
+    }
+  ],
+  "skills": [
+    "Server 2003",
+    "Server 2008 R2",
+    "Windows XP",
+    "Vista",
+    "7",
+    "8",
+    "Microsoft Office 2007",
+    "Microsoft Office 2013",
+    "Exchange 2003",
+    "Exchange 2008",
+    "Sharepoint",
+    "Active Directory"
+  ],
+  "projects": [],
+  "certifications": []
+}

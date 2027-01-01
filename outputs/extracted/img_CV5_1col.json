@@ -1,0 +1,43 @@
+{
+  "name": "Khalid Rosenbaum",
+  "email": null,
+  "phone": "+1 (555) 631 1538",
+  "education": [
+    {
+      "degree": "Bachelor's Degree in Information Technology",
+      "institution": "Oregon State University",
+      "start_date": null,
+      "end_date": null,
+      "gpa": null
+    }
+  ],
+  "experience": [
+    {
+      "title": "ASSISTANT DIRECTOR OF INFORMATION TECHNOLOGY",
+      "company": null,
+      "start_date": "12/2015",
+      "end_date": null,
+      "location": "Chicago, IL",
+      "highlights": []
+    },
+    {
+      "title": "TECHNICAL ASSISTANT, / INFORMATION TECHNOLOGY",
+      "company": null,
+      "start_date": "05/2009",
+      "end_date": "09/2015",
+      "location": "Dallas",
+      "highlights": []
+    },
+    {
+      "title": "INFORMATION TECHNOLOGY ASSISTANT",
+      "company": null,
+      "start_date": "04/2004",
+      "end_date": "11/2008",
+      "location": null,
+      "highlights": []
+    }
+  ],
+  "skills": [],
+  "projects": [],
+  "certifications": []
+}

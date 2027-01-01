@@ -1,0 +1,113 @@
+{
+  "name": "Pham Quoc Bao",
+  "email": "phan. quoc.baodew@gmail.com",
+  "phone": "+84 402 3719",
+  "education": [
+    {
+      "degree": "Bachelor of Software Engineering",
+      "institution": "University of Information Technology",
+      "start_date": "2019-2016",
+      "end_date": "2018-2016",
+      "gpa": null
+    }
+  ],
+  "experience": [
+    {
+      "title": "Senior Java Developer",
+      "company": "Giaqhangnhanh (GHN)",
+      "start_date": "Feb 2079",
+      "end_date": null,
+      "location": null,
+      "highlights": [
+        "Developed core shipment lifecycle services",
+        "Designed Kafka event pipeline",
+        "Optimised PostgreSQL sharding strategy",
+        "Containerised team services",
+        "Introduced Prometheus custom metrics"
+      ]
+    },
+    {
+      "title": "Java Developer",
+      "company": "SoftLotions Vietnam",
+      "start_date": "Jun 2076",
+      "end_date": "Art 2018",
+      "location": null,
+      "highlights": [
+        "Built REST APIs for a German logistics client",
+        "Implemented Spring Batch jobs",
+        "Wrote unit and integration tests",
+        "Supported production incidents",
+        "Mentored junior developers"
+      ]
+    }
+  ],
+  "skills": [
+    "Java 17",
+    "Java 11",
+    "Python (scripting)",
+    "Spring Boot",
+    "Spring MVC",
+    "Spring Security",
+    "Spring Batch",
+    "Apache Kafka",
+    "Rabbit",
+    "PostgreSQL",
+    "MySQL",
+    "Redis",
+    "Elasticsearch",
+    "Prometheus",
+    "Grafana",
+    "Kibana",
+    "OpenTelemetry",
+    "Detker",
+    "Kubemetes",
+    "Halm",
+    "AWS (ECS, RDS, 505, 53, basic EKS)",
+    "GCP",
+    "Jenkins",
+    "GitLab CI/CD",
+    "Nexus",
+    "Microservices",
+    "Event-driven",
+    "REST",
+    "gRPC"
+  ],
+  "projects": [
+    {
+      "name": "Last-Mile Delivery Tracking",
+      "description": null,
+      "technologies": [
+        "Kafka Streams",
+        "Elasticsearch"
+      ],
+      "url": null
+    },
+    {
+      "name": "Warehouse Management System API",
+      "description": null,
+      "technologies": [
+        "Kafka",
+        "Elasticsearch",
+        "OpenAPI"
+      ],
+      "url": null
+    }
+  ],
+  "certifications": [
+    {
+      "name": "TOEIC TSO'990",
+      "issuer": "IG Vietnam",
+      "date": "Nov 2022"
+    },
+    {
+      "name": "Oracle Certified Professional: Java SE 11 Developer",
+      "issuer": "Oracle",
+      "date": "Oct 2020"
+    },
+    {
+      "name": "AWS Certified Solutions Architect - Associate",
+      "issuer": "AWS",
+      "date": "Mar 2023"
+    }
+  ]
+}

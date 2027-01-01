@@ -1,0 +1,118 @@
+{
+  "name": "Dang Minh Tuan",
+  "email": "dang.minh.tuan.hcm@gmail.com",
+  "phone": "+84 923 117 780",
+  "education": [
+    {
+      "degree": "B.Eng. Computer Engineering",
+      "institution": "HCMUTE",
+      "start_date": "2014",
+      "end_date": "2018",
+      "gpa": null
+    }
+  ],
+  "experience": [
+    {
+      "title": "Java Developer",
+      "company": "Viettel Media (Viettel Group)",
+      "start_date": "Mar 2021",
+      "end_date": "Present",
+      "location": "Ho Chi Minh City",
+      "highlights": [
+        "Built and maintained content-delivery microservices (Java 17, Spring Boot) for a streaming platform with 400K subscribers.",
+        "Implemented Kafka consumers for content ingestion pipeline; handled schema evolution with Confluent Schema Registry.",
+        "Deployed services on AWS EKS; wrote basic Helm charts and configured CloudWatch alarms for error rate and latency.",
+        "Integrated with third-party CDN and DRM providers using Spring WebClient and circuit-breaker patterns (Resilience4j).",
+        "Performed code reviews for 2 junior developers; contributed to team internal wiki with architecture diagrams and API guides.",
+        "Participated in on-call rotation; documented and resolved 25+ production incidents over 2 years."
+      ]
+    },
+    {
+      "title": "Java Developer",
+      "company": "Mobifone Software and Technology (MST)",
+      "start_date": "Jun 2018",
+      "end_date": "Feb 2021",
+      "location": "Ho Chi Minh City",
+      "highlights": [
+        "Developed billing and subscription management APIs for Mobifone digital services using Spring Boot and MySQL.",
+        "Implemented idempotent payment retry logic and reconciliation jobs using Spring Batch processing 300K records nightly.",
+        "Contributed to the migration of a monolithic billing system to 4 Spring Boot microservices; participated in UAT and production cutover.",
+        "Wrote JUnit and Mockito unit tests achieving 70% coverage on owned modules.",
+        "Collaborated with business analysts to clarify and refine user stories; translated requirements into technical tasks."
+      ]
+    }
+  ],
+  "skills": [
+    "Java 17",
+    "JS (Node.js)",
+    "Spring Boot",
+    "Spring MVC",
+    "Spring Security",
+    "Spring Data",
+    "Apache Kafka",
+    "Redis Pub/Sub",
+    "MySQL",
+    "PostgreSQL",
+    "Redis",
+    "Cassandra",
+    "ELK Stack",
+    "Datadog",
+    "CloudWatch",
+    "Docker",
+    "AWS EKS",
+    "basic Helm",
+    "GitHub Actions",
+    "Jenkins",
+    "Microservices",
+    "REST",
+    "Event-driven",
+    "Resilience4j",
+    "Schema Registry / Avro",
+    "Dead-letter queue strategy",
+    "On-call incident response",
+    "API documentation (Swagger)",
+    "Agile / Scrum (PSM I)"
+  ],
+  "projects": [
+    {
+      "name": "VOD Streaming Metadata Service",
+      "description": null,
+      "technologies": [
+        "Spring Boot",
+        "Cassandra"
+      ],
+      "url": null
+    },
+    {
+      "name": "SMS Notification Gateway",
+      "description": null,
+      "technologies": [
+        "Spring Boot",
+        "Kafka"
+      ],
+      "url": null
+    }
+  ],
+  "certifications": [
+    {
+      "name": "TOEIC L&R",
+      "issuer": "IIG Vietnam",
+      "date": "Jun 2022"
+    },
+    {
+      "name": "OCA Java SE 11 Programmer",
+      "issuer": "Oracle",
+      "date": "Apr 2021"
+    },
+    {
+      "name": "AWS Cloud Practitioner",
+      "issuer": "Amazon Web Services",
+      "date": "Sep 2022"
+    },
+    {
+      "name": "Professional Scrum Master I (PSM I)",
+      "issuer": "Scrum.org",
+      "date": "Jan 2023"
+    }
+  ]
+}

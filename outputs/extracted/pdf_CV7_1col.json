@@ -1,0 +1,108 @@
+{
+  "name": "NGUYEN THI KIM OANH",
+  "email": "kimoanh.nguyen.dev@gmail.com",
+  "phone": "+84 896 340 112",
+  "education": [
+    {
+      "degree": "B.Sc. Information Technology",
+      "institution": "Can Tho University",
+      "start_date": "2012",
+      "end_date": "2016",
+      "gpa": "Top 10% of cohort"
+    }
+  ],
+  "experience": [
+    {
+      "title": "Senior Java Developer",
+      "company": "VNPT Technology (VinaPhone)",
+      "start_date": "Jan 2019",
+      "end_date": null,
+      "location": "Ho Chi Minh City",
+      "highlights": [
+        "Developed and maintained backend APIs for an e-learning platform (50K users) using Spring Boot 3 and PostgreSQL.",
+        "Introduced Kafka for asynchronous notification dispatch, decoupling the notification service from the core LMS and improving resilience.",
+        "Refactored legacy Oracle DB stored procedures to Spring Data JPA, improving maintainability and enabling database portability.",
+        "Led a 3-person sub-team for a student analytics module; coordinated task allocation and reviewed all pull requests.",
+        "Implemented Spring Security with JWT and refresh token rotation; conducted a security review addressing OWASP Top 10 vulnerabilities."
+      ]
+    },
+    {
+      "title": "Java Developer",
+      "company": "Tinh Van JSC",
+      "start_date": "Aug 2016",
+      "end_date": "Dec 2018",
+      "location": "Ho Chi Minh City",
+      "highlights": [
+        "Built Java EE web application modules for a public-sector human-resources management system covering 20K civil servant records.",
+        "Developed PL/SQL stored procedures and complex Oracle queries for payroll calculation; optimised batch processing from 4 hours to 50 minutes.",
+        "Integrated with external identity providers (LDAP) for single sign-on using Spring Security.",
+        "Maintained 90%+ unit test coverage on owned Java modules using JUnit 4 and Mockito.",
+        "Participated in project status meetings with government stakeholders; prepared progress reports and technical risk logs."
+      ]
+    }
+  ],
+  "skills": [
+    "Java 17",
+    "Java 8/11",
+    "PL/SQL",
+    "Spring Boot",
+    "Spring MVC",
+    "Spring Data JPA",
+    "Spring Security",
+    "Apache Kafka",
+    "JMS",
+    "Oracle DB",
+    "PostgreSQL",
+    "MySQL",
+    "Redis",
+    "ELK Stack",
+    "Prometheus",
+    "Docker",
+    "Kubernetes",
+    "AWS",
+    "Jenkins",
+    "Maven",
+    "GitLab CI",
+    "Layered monolith",
+    "REST",
+    "Microservices"
+  ],
+  "projects": [
+    {
+      "name": "Online Learning Platform API",
+      "description": null,
+      "technologies": [
+        "Spring Boot",
+        "PostgreSQL",
+        "Redis"
+      ],
+      "url": null
+    },
+    {
+      "name": "Student Records Digitalisation",
+      "description": null,
+      "technologies": [
+        "Spring Boot",
+        "PostgreSQL"
+      ],
+      "url": null
+    }
+  ],
+  "certifications": [
+    {
+      "name": "TOEIC L&R",
+      "issuer": "IIG Vietnam",
+      "date": "Mar 2023"
+    },
+    {
+      "name": "OCA Java SE 8 Programmer",
+      "issuer": "Oracle Corporation",
+      "date": "May 2017"
+    },
+    {
+      "name": "AWS Certified Cloud Practitioner (CLF-C02)",
+      "issuer": "Amazon Web Services",
+      "date": "Jul 2023"
+    }
+  ]
+}

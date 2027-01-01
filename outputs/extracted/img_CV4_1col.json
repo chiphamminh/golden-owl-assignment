@@ -1,0 +1,93 @@
+{
+  "name": "JUNE ONDRICKA",
+  "email": "+1(555) 637 6158",
+  "phone": "+1(555) 637 6158",
+  "education": [
+    {
+      "degree": "Bachelor's Degree in Computer Science",
+      "institution": "UNIVERSITY OF MINNESOTA, MORRIS",
+      "start_date": "2003",
+      "end_date": "2008",
+      "gpa": null
+    }
+  ],
+  "experience": [
+    {
+      "title": "DIRECTOR OF INFORMATION TECHNOLOGY",
+      "company": "Caterpillar",
+      "start_date": "01/2018",
+      "end_date": null,
+      "location": "Detroit, MI",
+      "highlights": [
+        "Provide advice and counsel to senior management concerning technology direction and strategies.",
+        "Ensure reliable uptime of all PCs, Servers, and Networking equipment installed at the local facility.",
+        "Work with Caterpillar Global IT services to ensure a productive, secure computing environment."
+      ]
+    },
+    {
+      "title": "INFORMATION TECHNOLOGY COORDINATOR",
+      "company": "Caterpillar",
+      "start_date": "02/2015",
+      "end_date": "07/2017",
+      "location": "San Francisco, CA",
+      "highlights": [
+        "Experience using versioning software/repositories such as Subversion and Team Foundation Studio.",
+        "Strong familiarity with usability standards.",
+        "Lead a project team with multiple-faceted and vendor resources, Be accountable for project success by strong project management skill, etc."
+      ]
+    },
+    {
+      "title": "INTERN",
+      "company": "Caterpillar",
+      "start_date": "09/2009",
+      "end_date": "01/2015",
+      "location": "San Francisco, CA",
+      "highlights": [
+        "Recognize problems which are beyond intern’s capabilities and learn from the experts in the area.",
+        "Works with senior management to establish priorities for feasibility studies, systems design and implementation to develop new and/or modify the company’s existing information processing systems."
+      ]
+    }
+  ],
+  "skills": [
+    "leadership",
+    "interpersonal skills",
+    "analytical skills",
+    "consulting",
+    "contracting",
+    "project management",
+    "collaborating",
+    "communication",
+    "negotiation",
+    "HTML/HTMLs",
+    "CSS/CSS3",
+    "JavaScript",
+    "agile",
+    "software development lifecycle",
+    "debugging",
+    "browser/platform compatibility testing",
+    "ArcGIS",
+    "Python",
+    "ArcGIS API for JavaScript",
+    "modern HTML"
+  ],
+  "projects": [
+    {
+      "name": null,
+      "description": null,
+      "technologies": [
+        "ArcGIS",
+        "Python",
+        "ArcGIS API for JavaScript",
+        "modern HTML"
+      ],
+      "url": null
+    }
+  ],
+  "certifications": [
+    {
+      "name": null,
+      "issuer": null,
+      "date": null
+    }
+  ]
+}

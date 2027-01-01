@@ -1,0 +1,144 @@
+{
+  "name": "NGUYEN TUAN ANH",
+  "email": "tuan.anh.dev@gmail.com",
+  "phone": "+84 912 345 678",
+  "education": [
+    {
+      "degree": "B.Eng. Computer Science",
+      "institution": "HCMUT",
+      "start_date": "2009",
+      "end_date": "2013",
+      "gpa": "3.7 / 4.0"
+    }
+  ],
+  "experience": [
+    {
+      "title": "Staff Engineer / Tech Lead",
+      "company": "MoMo (M_Service JSC)",
+      "start_date": "Apr 2020",
+      "end_date": null,
+      "location": "Ho Chi Minh City",
+      "highlights": [
+        "Owned technical strategy for the Wallet Core squad",
+        "Designed a reactive payment gateway using Spring WebFlux",
+        "Established full observability stack",
+        "Introduced Chaos Engineering practices",
+        "Mentored 4 mid-level engineers to senior level"
+      ]
+    },
+    {
+      "title": "Senior Java Developer",
+      "company": "Shopee (Sea Group)",
+      "start_date": "Jun 2017",
+      "end_date": "Mar 2020",
+      "location": "Ho Chi Minh City",
+      "highlights": [
+        "Developed and maintained high-throughput order management services",
+        "Implemented distributed saga orchestration",
+        "Tuned JVM GC configuration",
+        "Built Kafka consumer pipelines",
+        "Authored Helm chart templates"
+      ]
+    },
+    {
+      "title": "Java Developer",
+      "company": "FPT Software",
+      "start_date": "Aug 2013",
+      "end_date": "May 2017",
+      "location": "Ho Chi Minh City",
+      "highlights": [
+        "Delivered backend services for a Japanese insurance client",
+        "Refactored a legacy batch processing module",
+        "Implemented OAuth 2.0 / JWT-based authentication layer",
+        "Wrote integration tests"
+      ]
+    }
+  ],
+  "skills": [
+    "Java 17",
+    "Java 21",
+    "Kotlin",
+    "Spring Boot 3",
+    "WebFlux",
+    "Spring Cloud",
+    "Security",
+    "Apache Kafka",
+    "Kubernetes",
+    "Helm",
+    "AWS (EKS, MSK, Aurora)",
+    "GCP (GKE, Cloud SQL)",
+    "PostgreSQL",
+    "Redis",
+    "ES",
+    "Prometheus",
+    "Grafana",
+    "OpenTelemetry",
+    "Jaeger",
+    "Docker",
+    "ArgoCD",
+    "Istio",
+    "Terraform",
+    "GitHub Actions",
+    "Saga",
+    "CQRS",
+    "Event-driven",
+    "CompletableFuture",
+    "VT"
+  ],
+  "projects": [
+    {
+      "name": "Real-time Payment Reconciliation Platform",
+      "description": null,
+      "technologies": [
+        "Kafka",
+        "Spring Batch",
+        "PostgreSQL"
+      ],
+      "url": null
+    },
+    {
+      "name": "Internal Developer Platform (IDP)",
+      "description": null,
+      "technologies": [
+        "Kubernetes",
+        "Helm",
+        "CI/CD pipelines",
+        "Prometheus"
+      ],
+      "url": null
+    },
+    {
+      "name": "Monolith-to-Microservices Migration",
+      "description": null,
+      "technologies": [
+        "Java 8",
+        "Spring Boot 3",
+        "Kubernetes",
+        "Helm"
+      ],
+      "url": null
+    }
+  ],
+  "certifications": [
+    {
+      "name": "IELTS Academic",
+      "issuer": "British Council",
+      "date": "Mar 2022"
+    },
+    {
+      "name": "OCP Java SE 17 Developer",
+      "issuer": "Oracle",
+      "date": "Nov 2022"
+    },
+    {
+      "name": "Certified Kubernetes Admin (CKA)",
+      "issuer": "CNCF",
+      "date": "Aug 2021"
+    },
+    {
+      "name": "AWS Solutions Architect Prof.",
+      "issuer": "Amazon Web Services",
+      "date": "Jan 2023"
+    }
+  ]
+}

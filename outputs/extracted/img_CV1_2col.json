@@ -1,0 +1,68 @@
+{
+  "name": "JANE KNIGHTLEY",
+  "email": "jane.knightley@email.com",
+  "phone": "(123) 456-7890",
+  "education": [
+    {
+      "degree": "Bachelor of Science",
+      "institution": "Washington State University",
+      "start_date": "2016",
+      "end_date": "2020",
+      "gpa": null
+    }
+  ],
+  "experience": [
+    {
+      "title": "IT Technician Intern",
+      "company": "Yelp",
+      "start_date": "2020",
+      "end_date": "current",
+      "location": "Seattle, WA",
+      "highlights": [
+        "Collaborated with 3 interns to answer 30+ phone calls, emails, and chat messages per day",
+        "Communicated with clients to schedule appointments to resolve complex network issues",
+        "Maintained thorough knowledge of IT manual, increasing diagnose/repair time by 21%",
+        "Inspected office equipment and suggested repairs or replacements, reducing maintenance costs by 7%",
+        "Collaborated with tech team to create SQL queries and scripts, boosting efficiency for customers by 13%"
+      ]
+    },
+    {
+      "title": "Support Technician",
+      "company": "Washington State University Help Desk",
+      "start_date": "2019",
+      "end_date": "2020",
+      "location": "Pullman, WA",
+      "highlights": [
+        "Evaluated, diagnosed, and resolved technical issues with laptops and phones for 15+ students per day",
+        "Operated online chat system to address immediate concerns, resolving inquiries within 8 minutes on average",
+        "Maintained fax machines, printers, and copiers by performing minor repairs, saving $1.2K a year",
+        "Developed take-home booklets for students, reducing average number of unresolved tickets by 59%"
+      ]
+    },
+    {
+      "title": "Research Study Assistant",
+      "company": "Washington State University Social Sciences Dept.",
+      "start_date": "2016",
+      "end_date": "2019",
+      "location": "Pullman, WA",
+      "highlights": [
+        "Screened study candidates and provided study information, including safety rules and university policies",
+        "Recorded, organized, and cleaned study data, resulting in >2% of errors on finished datasheets",
+        "Analyzed individual project budgets to identify discrepancies, reducing extraneous spending by '7%",
+        "Answered 8 phone calls a day to answer inquiries about research information and participant eligibility"
+      ]
+    }
+  ],
+  "skills": [
+    "SQL",
+    "Network Infrastructure",
+    "Customer Service",
+    "Conflict Resolution",
+    "Network Security",
+    "Software Development Life Cycle (SDLC)",
+    "Python",
+    "Interpersonal Communication"
+  ],
+  "projects": [],
+  "certifications": []
+}

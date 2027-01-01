@@ -1,0 +1,87 @@
+{
+  "name": "Dennis Scherrer",
+  "email": "d.scherrer38@email.com",
+  "phone": "_J (123) 456-7890",
+  "education": [
+    {
+      "degree": "Bachelor of Science",
+      "institution": "Texas A&M University",
+      "start_date": "2005 - 2009",
+      "end_date": "2009",
+      "gpa": null
+    }
+  ],
+  "experience": [
+    {
+      "title": "IT Engineer",
+      "company": "Loomis Armored US, LLC",
+      "start_date": "2020",
+      "end_date": "current",
+      "location": "Houston, TX",
+      "highlights": [
+        "increased efficiency by 39%",
+        "decreased average ticket resolution time by 48%",
+        "reduced chances of a breach by 67%",
+        "met 100% of client requirements"
+      ]
+    },
+    {
+      "title": "Network Engineer",
+      "company": "ADP",
+      "start_date": "2017",
+      "end_date": "2020",
+      "location": "Houston, TX",
+      "highlights": [
+        "decreased work tickets by 28%",
+        "coached junior techs to resolve 84% of excessive escalations",
+        "presented results to internal staff"
+      ]
+    },
+    {
+      "title": "Systems Support Engineer",
+      "company": "Two Sigma",
+      "start_date": "2012",
+      "end_date": "2017",
+      "location": "Houston, TX",
+      "highlights": [
+        "prioritized urgent needs and scheduled projects to resolve tickets within 2 hours",
+        "trained 8 junior techs to manage tickets"
+      ]
+    },
+    {
+      "title": "IT Support Engineer",
+      "company": "Capital One",
+      "start_date": "2009",
+      "end_date": "2012",
+      "location": "Houston, TX",
+      "highlights": [
+        "resolved 12 network/software Level | tickets per shift",
+        "developed online FAQ articles to address common issues"
+      ]
+    }
+  ],
+  "skills": [
+    "Python",
+    "Microsoft 365",
+    "Agile Project Management",
+    "Network Infrastructure",
+    "Troubleshooting",
+    "Windows/Apple OS",
+    "VPN Maintenance",
+    "Verbal Communication",
+    "Customer Service"
+  ],
+  "projects": [],
+  "certifications": [
+    {
+      "name": "MCSE",
+      "issuer": null,
+      "date": null
+    },
+    {
+      "name": "CCNA",
+      "issuer": null,
+      "date": null
+    }
+  ]
+}
