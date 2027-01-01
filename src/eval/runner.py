@@ -113,6 +113,10 @@ def run_evaluation(
             embedder,
             str(q.get("question", "")),
             top_k=max_k,
+            retrieval_mode=settings.retrieval_mode,
+            rrf_k=settings.rrf_k,
+            bm25_weight=settings.bm25_weight,
+            strict_term_filter=settings.strict_term_filter,
         )
         ranked_pairs_by_id[qid] = [(rc.chunk.resume_id, rc.chunk.page) for rc in chunks]
 

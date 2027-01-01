@@ -77,6 +77,10 @@ def answer_questions_file(
             question,
             top_k=settings.rag_top_k,
             job_description_path=jd_path,
+            retrieval_mode=settings.retrieval_mode,
+            rrf_k=settings.rrf_k,
+            bm25_weight=settings.bm25_weight,
+            strict_term_filter=settings.strict_term_filter,
         )
         result = generate_answer(
             question,
@@ -84,6 +88,7 @@ def answer_questions_file(
             loaded_index,
             client,
             max_retries=settings.max_extract_retries,
+            prompt_mode=settings.qa_prompt_mode,
         )
         elapsed = time.perf_counter() - t0
         record = {

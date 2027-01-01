@@ -24,6 +24,15 @@ _REFUSAL_PHRASE_RE = re.compile(
     re.IGNORECASE,
 )
 
+# Activated only when strict_refusal=True (QA_PROMPT_MODE=v2) to catch global negative-existence
+# statements (e.g. "None of the candidates hold a PhD...") mislabeled as answerable=true.
+_NEGATIVE_EXISTENCE_RE = re.compile(
+    r"\b(?:none\s+of\s+the\s+(?:candidates?|resumes?|applicants?|profiles?)|"
+    r"no\s+(?:candidate|resume|applicant|one)\s+(?:has|have|holds?|possesses?|meets?|lists?|mentions?)|"
+    r"there\s+(?:is|are)\s+no\s+(?:candidates?|resumes?|applicants?))\b",
+    re.IGNORECASE,
+)
+
 _TOKEN_STOPWORDS = {
     "a", "an", "and", "are", "as", "at", "be", "by", "for", "from", "has", "have",
     "in", "is", "of", "on", "or", "the", "to", "was", "were", "with",
@@ -136,6 +145,8 @@ def verify_answer_payload(
     payload: dict[str, Any] | None,
     loaded_index: LoadedIndex,
     retrieved_chunks: list[RetrievedChunk],
+    *,
+    strict_refusal: bool = False,
 ) -> dict[str, Any]:
     """Normalize and deterministically verify LLM RAG JSON output.
 
@@ -182,5 +193,8 @@ def verify_answer_payload(
 
     if not answer or _REFUSAL_PHRASE_RE.search(answer):
         return {"answer": answer or REFUSAL_ANSWER, "citations": [], "answerable": False}
+
+    if strict_refusal and _NEGATIVE_EXISTENCE_RE.search(answer):
+        return {"answer": answer, "citations": [], "answerable": False}
 
     return {"answer": answer, "citations": verified, "answerable": True}

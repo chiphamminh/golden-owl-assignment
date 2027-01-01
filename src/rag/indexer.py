@@ -16,7 +16,7 @@ from src.config import Settings
 from src.ie.extractor import load_extracted_cache
 from src.ie.validator import DEFAULT_SCHEMA_PATH, load_schema_validator, validate_resume
 from src.parser.id_utils import discover_resumes
-from src.parser.ocr import OCREngine
+from src.parser.ocr import OCREngine, create_ocr_engine
 from src.parser.reader import PageRecord, compute_file_sha256, parse_resume_pages
 from src.rag.chunker import (
     SectionChunk,
@@ -319,6 +319,12 @@ def index_directory(
 
     raw_resumes = discover_resumes(input_dir)
     if raw_resumes:
+        active_ocr_engine = ocr_engine if ocr_engine is not None else create_ocr_engine(settings)
+        active_ocr_dpi = (
+            settings.vision_ocr_dpi
+            if (ocr_engine is None and settings.ocr_backend == "vision")
+            else settings.ocr_dpi
+        )
         total = len(raw_resumes)
         for idx, (resume_id, file_path) in enumerate(raw_resumes.items(), start=1):
             print(f"[{idx}/{total}] Indexing {resume_id} ({file_path.name})...")
@@ -326,10 +332,10 @@ def index_directory(
                 file_path,
                 resume_id,
                 cache_dir=settings.page_cache_dir,
-                ocr_engine=ocr_engine,
+                ocr_engine=active_ocr_engine,
                 tesseract_cmd=settings.tesseract_cmd,
                 min_chars_per_page=settings.ocr_min_chars_per_page,
-                ocr_dpi=settings.ocr_dpi,
+                ocr_dpi=active_ocr_dpi,
             )
             source_sha256 = compute_file_sha256(file_path)
             ie_record = _resolve_extracted_record(

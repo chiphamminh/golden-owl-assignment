@@ -1,0 +1,277 @@
+{
+  "baseline_path": "results/baseline_metrics.json",
+  "compared_experiment": "exp_combined",
+  "count": 10,
+  "examples": [
+    {
+      "case_id": "ie_img_CV5_1col",
+      "category": "ie_ocr_error",
+      "experiment_id": "exp_combined",
+      "gold": {
+        "email": null,
+        "phone": "+1 (555) 631 1538",
+        "n_skills": 10
+      },
+      "before": {
+        "email": null,
+        "phone": "+1 (555) 631 1538",
+        "n_skills": 0
+      },
+      "after": {
+        "email": null,
+        "phone": "+1 (555) 631 1538",
+        "n_skills": 10
+      },
+      "metric_before": {
+        "ie_f1": 0.4481
+      },
+      "metric_after": {
+        "ie_f1": 0.6226
+      },
+      "notes": "IE F1 changed 0.4481 -> 0.6226 (+0.1745)."
+    },
+    {
+      "case_id": "ie_img_CV4_1col",
+      "category": "ie_ocr_error",
+      "experiment_id": "exp_combined",
+      "gold": {
+        "email": null,
+        "phone": "+1 (555) 637 6158",
+        "n_skills": 7
+      },
+      "before": {
+        "email": "+1(555) 637 6158",
+        "phone": "+1(555) 637 6158",
+        "n_skills": 20
+      },
+      "after": {
+        "email": "+1(555) 637 6158",
+        "phone": "+1(555) 637 6158",
+        "n_skills": 11
+      },
+      "metric_before": {
+        "ie_f1": 0.5378
+      },
+      "metric_after": {
+        "ie_f1": 0.7506
+      },
+      "notes": "IE F1 changed 0.5378 -> 0.7506 (+0.2128)."
+    },
+    {
+      "case_id": "ie_scan_CV5_2col",
+      "category": "ie_ocr_error",
+      "experiment_id": "exp_combined",
+      "gold": {
+        "email": "oswin.faircloth@example.com",
+        "phone": "+1 555-0174",
+        "n_skills": 9
+      },
+      "before": {
+        "email": "oswin.faircloth@example.com",
+        "phone": "+1 555-0174",
+        "n_skills": 0
+      },
+      "after": {
+        "email": "oswin.faircloth@example.com",
+        "phone": "+1 555-0174",
+        "n_skills": 9
+      },
+      "metric_before": {
+        "ie_f1": 0.5507
+      },
+      "metric_after": {
+        "ie_f1": 0.792
+      },
+      "notes": "IE F1 changed 0.5507 -> 0.7920 (+0.2413)."
+    },
+    {
+      "case_id": "qa_q07",
+      "category": "single_candidate",
+      "experiment_id": "exp_combined",
+      "question": "What languages does Dashiell Voorhees list and at what proficiency levels?",
+      "gold": {
+        "answerable": true,
+        "expected_answer": "Dashiell Voorhees lists English (B2), Russian (B1), German (Upper-Intermediate), and French (Fluent)."
+      },
+      "before": {
+        "answerable": true,
+        "answer": "Dashiell Voorhees lists English (B22), Russian (81), German, French (Fluent) as his languages. He also mentions proficiency levels for some languages, but the proficiency levels for German and French are not specified.",
+        "n_citations": 1
+      },
+      "after": {
+        "answerable": true,
+        "answer": "Dashiell Voorhees lists English (B2), Russian (B1), German (Upper-Intermediate), and French (Fluent) as his languages.",
+        "n_citations": 1
+      },
+      "metric_before": {
+        "token_f1": 0.4
+      },
+      "metric_after": {
+        "token_f1": 0.8966
+      },
+      "notes": "token_f1 0.4000 -> 0.8966"
+    },
+    {
+      "case_id": "qa_q08",
+      "category": "multi_candidate",
+      "experiment_id": "exp_combined",
+      "question": "Which candidates hold the Certified Kubernetes Administrator (CKA) certification?",
+      "gold": {
+        "answerable": true,
+        "expected_answer": "Nguyen Tuan Anh (Certified Kubernetes Admin, Aug 2021) and Le Van Hoang (Certified Kubernetes Administrator, Dec 2022) hold the CKA certification."
+      },
+      "before": {
+        "answerable": true,
+        "answer": "['Le Van Hoang', 'NGUYEN TUAN ANH', 'Dang Minh Tuan']",
+        "n_citations": 3
+      },
+      "after": {
+        "answerable": true,
+        "answer": "Le Van Hoang",
+        "n_citations": 1
+      },
+      "metric_before": {
+        "token_f1": 0.4
+      },
+      "metric_after": {
+        "token_f1": 0.25
+      },
+      "notes": "token_f1 0.4000 -> 0.2500"
+    },
+    {
+      "case_id": "qa_q09",
+      "category": "multi_candidate",
+      "experiment_id": "exp_combined",
+      "question": "Which candidates hold the Certified Kubernetes Application Developer (CKAD) certification?",
+      "gold": {
+        "answerable": true,
+        "expected_answer": "Tran Thi Bich Thuy (CKAD, 04/2023) and Bui Thi Ngoc Tram (CKAD, Jun 2023) hold the Certified Kubernetes Application Developer certification."
+      },
+      "before": {
+        "answerable": true,
+        "answer": "TRAN THI BICH THUY, BUI THI NGOC TRAM, NGUYEN THI KIM OANH, NGUYEN TUAN ANH, LE VAN HOANG, PHAM MINH CHI, PHAM QUOC BAO, ALINA RUDIMENKO, DANG MINH TUAN",
+        "n_citations": 3
+      },
+      "after": {
+        "answerable": true,
+        "answer": "TRAN THI BICH THUY, Bui Thi Ngoc Tram",
+        "n_citations": 2
+      },
+      "metric_before": {
+        "token_f1": 0.3137
+      },
+      "metric_after": {
+        "token_f1": 0.5333
+      },
+      "notes": "token_f1 0.3137 -> 0.5333"
+    },
+    {
+      "case_id": "qa_q10",
+      "category": "multi_candidate",
+      "experiment_id": "exp_combined",
+      "question": "Which candidates graduated from Ho Chi Minh City University of Technology (HCMUT)?",
+      "gold": {
+        "answerable": true,
+        "expected_answer": "Nguyen Tuan Anh (B.Eng. Computer Science, 2009-2013) and Le Van Hoang (B.Eng. Software Engineering, 2009-2014) graduated from HCMUT."
+      },
+      "before": {
+        "answerable": true,
+        "answer": "The following candidates graduated from Ho Chi Minh City University of Technology (HCMUT): Le Van Hoang, Nguyen Tuan Anh, Nguyen Thi Kim Oanh, Tran Thi Bich Thuy, and Pham Minh Chi.",
+        "n_citations": 2
+      },
+      "after": {
+        "answerable": true,
+        "answer": "['NGUYEN TUAN ANH', 'TRAN THI BICH THUY', 'LE VAN HOANG', 'NGUYEN THI KIM OANH', 'BUI THI NGOC TRAM', 'PHAM QUOC BAO', 'VO THI HONG NUNG']",
+        "n_citations": 6
+      },
+      "metric_before": {
+        "token_f1": 0.3774
+      },
+      "metric_after": {
+        "token_f1": 0.2553
+      },
+      "notes": "token_f1 0.3774 -> 0.2553"
+    },
+    {
+      "case_id": "qa_q11",
+      "category": "multi_candidate",
+      "experiment_id": "exp_combined",
+      "question": "Which candidates list Go or Golang in their skills section?",
+      "gold": {
+        "answerable": true,
+        "expected_answer": "Tran Thi Bich Thuy lists Go (intermediate) and Oswin Faircloth lists Golang in their skills sections."
+      },
+      "before": {
+        "answerable": true,
+        "answer": "JUNE ONDRICKA, PHAM MINH CHI, TRAN THI BICH THUY, and Oswin Faircloth list Go or Golang in their skills section.",
+        "n_citations": 4
+      },
+      "after": {
+        "answerable": true,
+        "answer": "PHAM MINH CHI, Oswin Faircloth",
+        "n_citations": 1
+      },
+      "metric_before": {
+        "token_f1": 0.6667
+      },
+      "metric_after": {
+        "token_f1": 0.1905
+      },
+      "notes": "token_f1 0.6667 -> 0.1905"
+    },
+    {
+      "case_id": "qa_q12",
+      "category": "comparison",
+      "experiment_id": "exp_combined",
+      "question": "Compare Nguyen Tuan Anh and Tran Thi Bich Thuy on their years of experience and Kubernetes certifications.",
+      "gold": {
+        "answerable": true,
+        "expected_answer": "Nguyen Tuan Anh has 11 years of software engineering experience and holds the CKA certification (Aug 2021), whereas Tran Thi Bich Thuy has 9 years of backend engineering experience and holds the CKAD certification (04/2023)."
+      },
+      "before": {
+        "answerable": true,
+        "answer": "Nguyen Tuan Anh has 11 years of experience, while Tran Thi Bich Thuy has 9 years of experience. Tran Thi Bich Thuy is certified as Certified Kubernetes Application Developer (CKAD), while Nguyen Tuan Anh is certified as Certified Kubernetes Admin (CKA).",
+        "n_citations": 4
+      },
+      "after": {
+        "answerable": true,
+        "answer": "Nguyen Tuan Anh has 11 years of experience, while Tran Thi Bich Thuy has 9 years of experience. Nguyen Tuan Anh is certified as Certified Kubernetes Admin (CKA), whereas Tran Thi Bich Thuy is certified as Certified Kubernetes Application Developer (CKAD).",
+        "n_citations": 2
+      },
+      "metric_before": {
+        "token_f1": 0.4935
+      },
+      "metric_after": {
+        "token_f1": 0.5195
+      },
+      "notes": "token_f1 0.4935 -> 0.5195"
+    },
+    {
+      "case_id": "qa_q15",
+      "category": "jd_fit",
+      "experiment_id": "exp_combined",
+      "question": "Who is the strongest candidate for a Senior Backend Developer role requiring deep Java 17+, Spring Boot 3, Kafka, Kubernetes, cloud architecture, and technical leadership?",
+      "gold": {
+        "answerable": true,
+        "expected_answer": "Nguyen Tuan Anh is the strongest fit, bringing 11 years of experience, Staff Engineer / Tech Lead leadership of a 12-engineer squad at MoMo, Java 17/21, Spring Boot 3/WebFlux, Kafka, Kubernetes/Helm, and certifications including AWS Solutions Architect Professional, CKA, and OCP Java SE 17 Developer."
+      },
+      "before": {
+        "answerable": false,
+        "answer": "This information is not present in the provided resumes.",
+        "n_citations": 0
+      },
+      "after": {
+        "answerable": false,
+        "answer": "This information is not present in the provided resumes.",
+        "n_citations": 0
+      },
+      "metric_before": {
+        "token_f1": 0.0702
+      },
+      "metric_after": {
+        "token_f1": 0.0702
+      },
+      "notes": "token_f1 0.0702 -> 0.0702"
+    }
+  ]
+}
